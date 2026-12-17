@@ -1,5 +1,9 @@
 # Muhammad Hadi — Software Engineer Portfolio
 
+🌐 **[View Live Portfolio](https://muhammad-hadi-portfolio-kappa.vercel.app/)**
+
+Building web products, AI tools, and digital experiences.
+
 **Building web products, AI tools, and digital experiences.**
 
 Welcome to my personal developer portfolio. I'm Muhammad Hadi, a Software Engineering student at the University of Stirling, based in the United Arab Emirates.
